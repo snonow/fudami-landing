@@ -10,5 +10,5 @@
 - [Pricing](https://fudami.net/pricing): planned plans; nothing is sold yet.
 - [Waitlist](https://fudami.net/waitlist): leave an email to hear when the native apps arrive.
 - [Jisho dictionary](https://jisho.fudami.net/): search words in romaji, kana or kanji, browse kanji by radical; see its own llms.txt.
-- [Credits](https://fudami.net/credits): open data used (JMdict, KANJIDIC2, KanjiVG, Tatoeba, JLPT lists) and licences.
+- [Credits](https://fudami.net/credits): open data used (JMdict, KANJIDIC2, KanjiVG, JLPT lists) and licences.
 - [Privacy](https://fudami.net/privacy), [Terms](https://fudami.net/terms), [Legal notice](https://fudami.net/legal).
