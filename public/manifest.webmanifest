@@ -1,7 +1,7 @@
 {
   "name": "fudami",
   "short_name": "fudami",
-  "description": "Japanese that stays learned: spaced repetition for kana, kanji and words.",
+  "description": "Japanese that stays learned: spaced repetition for kana and words.",
   "lang": "en",
   "start_url": "/",
   "scope": "/",
