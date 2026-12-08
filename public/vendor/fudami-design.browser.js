@@ -219,7 +219,7 @@
         attrs.rel = "noopener noreferrer"; // without it the opened page gets window.opener
       }
       const node = el("a", {
-        className: `btn-hanko rounded-xl text-xs uppercase tracking-widest no-underline ${extraClass}`,
+        className: `btn-hanko rounded-xl text-xs no-underline ${extraClass}`,
         attrs,
       });
       if (cta.icon) node.appendChild(el("span", { className: "material-symbols-outlined text-[15px]", text: cta.icon }));
