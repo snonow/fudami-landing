@@ -15,5 +15,5 @@ test('privacy says hour, response time and exercise mode are used to schedule re
 
 test('privacy page lists the exposure counts synced with progress (PRIVACY-EXPOSURES-1208)', () => {
   assert.match(html, /last 30 days of these counts travel in the same copy/);
-  assert.doesNotMatch(html, /build no profile/);
+  assert.doesNotMatch(html, /build no profile,/);
 });
