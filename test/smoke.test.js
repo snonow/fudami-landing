@@ -159,9 +159,22 @@ test('the sitemap lists exactly the indexable pages, and robots.txt points at it
   assert.deepStrictEqual(listed, expected);
   const robots = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
   assert.match(robots, /^Sitemap: https:\/\/fudami\.net\/sitemap\.xml$/m);
-  assert.doesNotMatch(robots, /^Disallow:\s*\/\s*$/m, 'robots.txt must not block the whole site');
-  for (const bot of ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Google-Extended']) {
-    assert.match(robots, new RegExp(`User-agent: ${bot}\\nAllow: /`), `${bot} is not explicitly welcome`);
+});
+
+// Owner decision 2026-12-11 (fudami-docs adr/0013): search engines and AI search index the site, AI training crawlers do not.
+const blocksSite = (robots, agent) => {
+  // A group is consecutive User-agent lines and the rules after them; the most specific group wins, else `*`.
+  const groups = robots.split(/\n\s*\n/).map((g) => ({ agents: [...g.matchAll(/^User-agent:\s*(\S+)/gim)].map((m) => m[1].toLowerCase()), rules: g }));
+  const group = groups.find((g) => g.agents.includes(agent.toLowerCase())) ?? groups.find((g) => g.agents.includes('*'));
+  return /^Disallow:\s*\/\s*$/m.test(group.rules);
+};
+test('robots.txt lets search engines and AI search in and keeps AI training crawlers out', () => {
+  const robots = fs.readFileSync(path.join(ROOT, 'robots.txt'), 'utf8');
+  for (const bot of ['Googlebot', 'Bingbot', 'DuckDuckBot', 'OAI-SearchBot', 'Claude-SearchBot', 'PerplexityBot', 'ChatGPT-User']) {
+    assert.ok(!blocksSite(robots, bot), `${bot} must be allowed`);
+  }
+  for (const bot of ['GPTBot', 'ClaudeBot', 'Google-Extended', 'Applebot-Extended', 'CCBot', 'Bytespider']) {
+    assert.ok(blocksSite(robots, bot), `${bot} must be disallowed`);
   }
 });
 
