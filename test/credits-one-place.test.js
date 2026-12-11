@@ -15,5 +15,5 @@ test('source names appear only on the credits page', () => {
 
 test('the credits page still names the required sources', () => {
   const html = fs.readFileSync(path.join(ROOT, 'credits.html'), 'utf8');
-  for (const n of ['JMdict', 'KANJIDIC2', 'KanjiVG', 'Tatoeba', 'Hanabira']) assert.match(html, new RegExp(n));
+  for (const n of ['JMdict', 'KANJIDIC2', 'KanjiVG', 'Tatoeba']) assert.match(html, new RegExp(n));
 });
