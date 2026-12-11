@@ -23,3 +23,15 @@ test('pricing: Free (€0) and Pro side by side, one line under each CTA', () =>
     assert.match(html, /Opens the Pro page in the app\. Sign in, then pay/, f);
   }
 });
+
+test('copy fits monthly and yearly plans, and guests have no time limit', () => {
+  for (const f of ['index.html', 'pricing.html']) {
+    const html = read(f);
+    assert.match(html, /end of the period you paid for/, f);
+    assert.doesNotMatch(html, /end of the month|first day/i, f);
+    assert.match(html, /No account needed to start\./, f);
+  }
+  assert.match(read('terms.html'), /monthly or yearly/);
+  assert.doesNotMatch(read('terms.html'), /optional monthly subscription/);
+  assert.doesNotMatch(read('llms.txt'), /first day/);
+});
