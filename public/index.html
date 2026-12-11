@@ -184,24 +184,35 @@
   <!-- Pro -->
   <section class="py-20 md:py-28 px-6 md:px-8" id="pro" aria-labelledby="pro-title">
     <div class="max-w-[800px] mx-auto">
-<section class="rounded-[2rem] bg-surface p-8 md:p-10" aria-labelledby="pro-title">
-      <h2 id="pro-title" class="text-2xl md:text-3xl font-extrabold text-washi-light mb-2">fudami Pro</h2>
-      <p class="text-4xl font-extrabold text-washi-light mb-1">&euro;5.99 <span class="block text-base font-medium text-sumi/80 mt-1">a month, VAT included</span></p>
-      <p class="text-sumi/80 mb-6">Or $6.99 a month, plus tax where it applies.</p>
-      <p class="text-sumi/80 leading-relaxed mb-6">Everything above stays free. Pro adds extras on top:</p>
-      <ul class="flex flex-col gap-4 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>The Momiji collection: autumn colours, temple-bell sounds and a branch that turns red as you study.</span></li>
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Seals for each streak milestone and each season you study, kept for good.</span></li>
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Writing correction and a conversation partner, arriving one after the other.</span></li>
-      </ul>
-      <ul class="flex flex-col gap-4 mt-6 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>A 14-day trial that you start yourself: no card, nothing billed, and it ends on its own.</span></li>
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Cancel any time and keep Pro to the end of the month you paid for.</span></li>
-        <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Full refund on request within 14 days of your first payment.</span></li>
-      </ul>
-      <a href="https://app.fudami.net/pro" class="btn-hanko mt-8 px-8 py-4 rounded-2xl text-base inline-flex items-center justify-center gap-2 no-underline">Try Pro free for 14 days<span class="material-symbols-outlined text-xl" aria-hidden="true">arrow_forward</span></a>
-      <p class="text-sm text-sumi/80 mt-4">You start it inside the app, signed in. Payment is handled by Link (Stripe), which sends your receipt.</p>
-</section>
+<div class="grid grid-cols-2 gap-3 mb-10" id="plans">
+  <section class="rounded-[2rem] bg-surface p-5 flex flex-col" aria-labelledby="free-title">
+    <h2 id="free-title" class="text-2xl font-extrabold text-washi-light mb-2">Free</h2>
+    <p class="text-4xl font-extrabold text-washi-light mb-1">&euro;0 <span class="block text-sm font-medium text-sumi/80 mt-1">no ads, no card</span></p>
+    <div class="mt-auto pt-4"><a href="https://app.fudami.net/" class="btn-hanko px-3 py-3 rounded-2xl text-sm w-full inline-flex items-center justify-center no-underline">Start learning</a>
+    <p class="text-xs text-sumi/80 mt-3">Opens the app. No account needed for your first day.</p></div>
+  </section>
+  <section class="rounded-[2rem] bg-surface p-5 flex flex-col" aria-labelledby="pro-title">
+    <h2 id="pro-title" class="text-2xl font-extrabold text-washi-light mb-2">Pro</h2>
+    <p class="text-4xl font-extrabold text-washi-light mb-1">&euro;5.99 <span class="block text-sm font-medium text-sumi/80 mt-1">a month, VAT included</span></p>
+    <div class="mt-auto pt-4"><a href="https://app.fudami.net/pro" class="btn-hanko px-3 py-3 rounded-2xl text-sm w-full inline-flex items-center justify-center no-underline">Go Pro</a>
+    <p class="text-xs text-sumi/80 mt-3">Opens the Pro page in the app. Sign in, then pay on a secure Stripe page.</p></div>
+  </section>
+</div>
+<section class="rounded-[2rem] bg-surface p-8 md:p-10" aria-labelledby="pro-adds-title">
+    <h2 id="pro-adds-title" class="text-2xl md:text-3xl font-extrabold text-washi-light mb-2">What Pro adds</h2>
+    <p class="text-sumi/80 mb-6">Or $6.99 a month, plus tax where it applies. Everything free stays free; Pro adds extras on top:</p>
+    <ul class="flex flex-col gap-4 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
+      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>The Momiji collection: autumn colours, temple-bell sounds and a branch that turns red as you study.</span></li>
+      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Seals for each streak milestone and each season you study, kept for good.</span></li>
+      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Writing correction and a conversation partner, arriving one after the other.</span></li>
+    </ul>
+    <ul class="flex flex-col gap-4 mt-6 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
+      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Cancel any time and keep Pro to the end of the month you paid for.</span></li>
+      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Full refund on request within 14 days of your first payment.</span></li>
+    </ul>
+    <p class="text-sm text-sumi/80 mt-6">Payment is handled by Link (Stripe), which sends your receipt.</p>
+  </section>
+
 
 
     </div>
@@ -212,7 +223,7 @@
     <div class="max-w-[800px] mx-auto">
       <h2 id="faq-title" class="text-3xl md:text-5xl font-extrabold tracking-tight text-washi-light mb-10">Questions</h2>
       <div class="flex flex-col gap-3 [&_details]:rounded-2xl [&_details]:bg-surface [&_details]:px-6 [&_summary]:flex [&_summary]:justify-between [&_summary]:gap-4 [&_summary]:py-5 [&_summary]:cursor-pointer [&_summary]:text-lg [&_summary]:font-bold [&_summary]:text-washi-light [&_summary]:list-none [&_summary::-webkit-details-marker]:hidden [&_details[open]_summary>span]:rotate-45 [&_p]:pb-6 [&_p]:text-sumi/80 [&_p]:leading-relaxed">
-        <details open><summary>Is fudami free?<span class="text-2xl leading-none text-hanko-red transition-transform" aria-hidden="true">+</span></summary><p>Yes. Learning is free, forever, with no ads. <a href="pricing" class="underline">Pro</a> is optional: &euro;5.99 a month (VAT included) or $6.99, with a 14-day trial that needs no card.</p></details>
+        <details open><summary>Is fudami free?<span class="text-2xl leading-none text-hanko-red transition-transform" aria-hidden="true">+</span></summary><p>Yes. Learning is free, forever, with no ads. <a href="pricing" class="underline">Pro</a> is optional: &euro;5.99 a month (VAT included) or $6.99.</p></details>
         <details><summary>Do I need an account?<span class="text-2xl leading-none text-hanko-red transition-transform" aria-hidden="true">+</span></summary><p>No. You can start as a guest: your progress is kept in this browser. Create an account whenever you like.</p></details>
         <details><summary>What can I learn today?<span class="text-2xl leading-none text-hanko-red transition-transform" aria-hidden="true">+</span></summary><p>Japanese from the very first kana, on a guided path toward the JLPT. New levels are added over time. New to the words? The <a href="glossary" class="underline">glossary</a> explains kana, kanji and the <a href="glossary#jlpt" data-wiki-trigger="jlpt" class="underline">JLPT</a> in plain words, and <a href="why-kana" class="underline">why we start with kana</a>.</p></details>
         <details><summary>Where is my progress kept?<span class="text-2xl leading-none text-hanko-red transition-transform" aria-hidden="true">+</span></summary><p>On this device. With an account, your answers are also saved on our servers; sign in on another device and your progress follows. The <a href="privacy" class="underline">privacy page</a> lists everything we store and for how long.</p></details>
