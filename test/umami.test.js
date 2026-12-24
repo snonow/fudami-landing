@@ -42,8 +42,9 @@ test('the bootstrap adds Umami\'s tag with this site\'s id, through our own orig
   const added = [];
   new Function('document', 'location', js)({ createElement: () => ({ dataset: {} }), head: { appendChild: (s) => added.push(s) } }, { hostname: 'fudami.net', origin: 'https://fudami.net' });
   const [s] = added;
-  assert.deepStrictEqual([s.defer, s.src, s.dataset.websiteId, s.dataset.hostUrl, s.dataset.domains, s.dataset.doNotTrack, s.dataset.excludeSearch],
-    [true, '/st/u.js', ID, 'https://fudami.net/st', 'fudami.net', 'true', 'true']);
+  assert.deepStrictEqual([s.defer, s.src, s.dataset.websiteId, s.dataset.hostUrl, s.dataset.domains, s.dataset.doNotTrack, s.dataset.beforeSend],
+    [true, '/st/u.js', ID, 'https://fudami.net/st', 'fudami.net', 'true', 'fdUtm']);
+  assert.deepStrictEqual(globalThis.fdUtm('event', {url: 'https://fudami.net/?utm_source=instagram&q=secret&utm_medium=bio', referrer: 'https://t.co/x?s=20'}), {url: 'https://fudami.net/?utm_source=instagram&utm_medium=bio', referrer: 'https://t.co/x'}, 'campaign tags kept, everything else dropped');
   assert.ok(!js.includes('stats.example.test'), 'the stats host never reaches the browser');
 });
 

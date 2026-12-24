@@ -5,6 +5,8 @@
 // s.js is a tiny bootstrap that adds Umami's tag with this site's id; u.js is Umami's own script; api/send is its beacon.
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/;
 const ROUTES = { 's.js': ['GET', null], 'u.js': ['GET', '/script.js'], 'api/send': ['POST', '/api/send'] };
+// A query can hold tokens or searched words: only the campaign tags (utm_*) leave the browser, so sources are counted.
+const UTM_ONLY = "globalThis.fdUtm=(t,p)=>{for(const k of['url','referrer']){const v=p&&p[k],i=v?v.indexOf('?'):-1;if(i>=0){const q=new URLSearchParams([...new URLSearchParams(v.slice(i+1).split('#')[0])].filter(([n])=>n.startsWith('utm_'))).toString();p[k]=v.slice(0,i)+(q?'?'+q:'')}}return p};";
 const JS = { 'content-type': 'text/javascript', 'cache-control': 'public, max-age=3600' };
 
 export async function onRequest({ request, env, params }) {
@@ -16,9 +18,9 @@ export async function onRequest({ request, env, params }) {
   if (Number(request.headers.get('content-length') || 0) > 8192) return new Response('too large', { status: 413 }); // a beacon is ~1 KB: the open door must not carry bulk
   if (name === 's.js') {
     return new Response(
-      `(()=>{const s=document.createElement('script');s.defer=true;s.src='/st/u.js';` +
+      `(()=>{${UTM_ONLY}const s=document.createElement('script');s.defer=true;s.src='/st/u.js';` +
         `Object.assign(s.dataset,{websiteId:${JSON.stringify(env.UMAMI_WEBSITE_ID)},domains:location.hostname,` +
-        `hostUrl:location.origin+'/st',doNotTrack:'true',excludeSearch:'true'});document.head.appendChild(s)})()`,
+        `hostUrl:location.origin+'/st',doNotTrack:'true',beforeSend:'fdUtm'});document.head.appendChild(s)})()`,
       { headers: JS },
     );
   }
