@@ -24,8 +24,8 @@ const showToast = FudamiDesign.showToast;
 
 // ── Audience measurement ─────────────────────────────────────────────────────
 // Self-hosted Umami through our own origin (functions/st). Production host only, and not for a browser that sends
-// Do Not Track or Global Privacy Control; with no UMAMI_HOST / UMAMI_WEBSITE_ID the function answers an empty script.
-if (location.hostname === 'fudami.net' && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl) {
+// Do Not Track or Global Privacy Control, and not for an automated one (our tests); with no UMAMI_HOST / UMAMI_WEBSITE_ID the function answers an empty script.
+if (location.hostname === 'fudami.net' && navigator.doNotTrack !== '1' && !navigator.globalPrivacyControl && !navigator.webdriver) {
   const s = document.createElement('script');
   Object.assign(s, { defer: true, src: '/st/s.js' });
   document.head.appendChild(s);

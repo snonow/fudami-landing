@@ -61,6 +61,7 @@ test('the loader runs on the production host only, off for Do Not Track and GPC,
   assert.strictEqual(run('x.pages.dev', {}).length, 0);
   assert.strictEqual(run('fudami.net', { doNotTrack: '1' }).length, 0);
   assert.strictEqual(run('fudami.net', { globalPrivacyControl: true }).length, 0);
+  assert.strictEqual(run('fudami.net', { webdriver: true }).length, 0); // automated: our own tests
   assert.ok(!/https?:\/\//.test(block), 'the CSP stays untouched: no external host in the loader');
 });
 
