@@ -7,21 +7,21 @@
 <title>fudami: Japanese spaced repetition with a daily habit</title>
 
 <!-- SEO -->
-<meta name="description" content="Japanese spaced repetition with a daily habit. Each kana and word comes back the day you are about to forget it; a streak, a goal you set and visible progress keep you coming back. Free, forever, with no ads."/>
+<meta name="description" content="Japanese spaced repetition, a few minutes a day. Each kana and word comes back the day you are about to forget it, and a map of your lessons shows how far you have come. Free, forever, with no ads."/>
 <meta name="author" content="fudami"/>
 <meta property="og:title" content="fudami: Your memory sets the pace"/>
 <meta property="og:type" content="website"/>
 <meta property="og:url" content="https://fudami.net/"/>
 <meta property="og:site_name" content="fudami"/>
 <meta property="og:locale" content="en_US"/>
-<meta property="og:description" content="Each kana and word comes back when your memory needs it, not when a lesson plan says so. A streak, a goal you set and progress you can see keep you coming back."/>
+<meta property="og:description" content="Each kana and word comes back when your memory needs it, not when a lesson plan says so. A map of your lessons shows how far you have come."/>
 <meta property="og:image" content="https://fudami.net/assets/og-image.png"/>
 <meta property="og:image:width" content="1200"/>
 <meta property="og:image:height" content="630"/>
-<meta property="og:image:alt" content="fudami: Your memory sets the pace. Two screens of the app: a lesson and the Progress screen."/>
+<meta property="og:image:alt" content="fudami: Your memory sets the pace. Two screens of the app: a lesson and the map of lessons."/>
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="fudami: Your memory sets the pace"/>
-<meta name="twitter:description" content="Each kana and word comes back when your memory needs it, not when a lesson plan says so. A streak, a goal you set and progress you can see keep you coming back."/>
+<meta name="twitter:description" content="Each kana and word comes back when your memory needs it, not when a lesson plan says so. A map of your lessons shows how far you have come."/>
 <meta name="twitter:image" content="https://fudami.net/assets/og-image.png"/>
 <meta name="robots" content="index, follow"/>
 <link rel="canonical" href="https://fudami.net/"/>
@@ -70,7 +70,7 @@
     <div class="max-w-[1200px] mx-auto grid lg:grid-cols-[1.1fr_1fr] items-center gap-14 lg:gap-10">
       <div class="flex flex-col gap-7 text-center lg:text-left items-center lg:items-start">
         <h1 class="text-hero-display text-washi-light [text-wrap:balance]">Your memory sets the pace</h1>
-        <p class="text-lg md:text-xl text-sumi/80 max-w-[34rem] leading-relaxed">Each kana and word comes back when your memory needs it, not when a lesson plan says so. A streak, a goal you set and progress you can see keep you coming back.</p>
+        <p class="text-lg md:text-xl text-sumi/80 max-w-[34rem] leading-relaxed">Each kana and word comes back when your memory needs it, not when a lesson plan says so. A map of your lessons shows how far you have come.</p>
         <div class="flex flex-col sm:flex-row items-center gap-5">
           <a href="https://app.fudami.net/" class="btn-hanko px-8 py-4 rounded-2xl text-base inline-flex items-center justify-center gap-2 no-underline">
             Start learning
@@ -82,15 +82,15 @@
       </div>
       <div class="mx-auto w-full max-w-[480px] grid grid-cols-2 gap-4 items-start">
         <figure class="m-0 ">
-          <img src="assets/app/lesson-light.webp" alt="A lesson: the third right answer in a row" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
-          <img src="assets/app/lesson-dark.webp" alt="A lesson: the third right answer in a row" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
+          <img src="assets/app/lesson-light.webp" alt="A lesson: a right answer, the word in its sentence, and a green Continue button" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
+          <img src="assets/app/lesson-dark.webp" alt="A lesson: a right answer, the word in its sentence, and a green Continue button" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
         </figure>
         <div class="mt-12">
         <figure class="m-0 ">
-          <img src="assets/app/seal-light.webp" alt="The end of a lesson on day 14: the 14-day seal" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
-          <img src="assets/app/seal-dark.webp" alt="The end of a lesson on day 14: the 14-day seal" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
+          <img src="assets/app/new-word-light.webp" alt="A new word in a lesson: its reading, its meaning, its sound and an example sentence" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
+          <img src="assets/app/new-word-dark.webp" alt="A new word in a lesson: its reading, its meaning, its sound and an example sentence" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
         </figure>
-          <p class="text-xs text-sumi/80 mt-2">An example learner, day 14.</p>
+          <p class="text-xs text-sumi/80 mt-2">An example learner.</p>
         </div>
       </div>
     </div>
@@ -102,33 +102,29 @@
       <div class="flex flex-col gap-4">
         <h2 id="timed-title" class="text-3xl md:text-5xl font-extrabold tracking-tight text-washi-light">Reviews timed for you</h2>
         <p class="text-sumi/80 leading-relaxed"><a href="fsrs" class="underline underline-offset-4">FSRS</a>, an open scheduling algorithm, picks the day each kana and word comes back: the day you are about to forget it. Nothing to configure, and no pile of overdue cards.</p>
-        <p class="text-sumi/80 leading-relaxed">The Progress screen shows what is coming this week and how much of what you learned now holds.</p>
+        <p class="text-sumi/80 leading-relaxed">The Graph tab shows how much you remember when you are asked again, and how many words will still be there in a month.</p>
       </div>
       <div class="mx-auto w-full max-w-[300px]">
         <figure class="m-0 ">
-          <img src="assets/app/progress-light.webp" alt="The Progress screen of an example learner on day 14: memory stages for kana and words, and the reviews planned for the next seven days" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
-          <img src="assets/app/progress-dark.webp" alt="The Progress screen of an example learner on day 14: memory stages for kana and words, and the reviews planned for the next seven days" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
+          <img src="assets/app/progress-light.webp" alt="The Graph tab of an example learner on day 14: 91 % remembered when asked again, and 38 words that will still be there in a month" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
+          <img src="assets/app/progress-dark.webp" alt="The Graph tab of an example learner on day 14: 91 % remembered when asked again, and 38 words that will still be there in a month" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
         </figure>
       </div>
     </div>
   </section>
 
-  <!-- Claim: the habit is yours -->
-  <section class="py-20 md:py-28 px-6 md:px-8" aria-labelledby="habit-title">
+  <!-- Claim: the map -->
+  <section class="py-20 md:py-28 px-6 md:px-8" aria-labelledby="map-title">
     <div class="max-w-[1100px] mx-auto grid md:grid-cols-2 gap-12 md:gap-16 items-center">
-      <div class="mx-auto w-full max-w-[480px] grid grid-cols-2 gap-4 items-start md:order-1 order-2">
+      <div class="mx-auto w-full max-w-[300px] md:order-1 order-2">
         <figure class="m-0 ">
-          <img src="assets/app/hub-light.webp" alt="The home screen: a 14-day streak with two freezes, and what to practise next" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
-          <img src="assets/app/hub-dark.webp" alt="The home screen: a 14-day streak with two freezes, and what to practise next" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
+          <img src="assets/app/map-light.webp" alt="The home screen of an example learner on day 14: the map of lessons, the finished ones above and the next one marked" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
+          <img src="assets/app/map-dark.webp" alt="The home screen of an example learner on day 14: the map of lessons, the finished ones above and the next one marked" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
         </figure>
-        <div class="mt-12"><figure class="m-0 ">
-          <img src="assets/app/stamps-light.webp" alt="The stamp book: one red seal for each day practised" width="600" height="1298" class="dark:hidden w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10"/>
-          <img src="assets/app/stamps-dark.webp" alt="The stamp book: one red seal for each day practised" width="600" height="1298" class="hidden dark:block w-full h-auto rounded-[1.8rem] ring-1 ring-sumi/10" loading="lazy"/>
-        </figure></div>
       </div>
       <div class="flex flex-col gap-4 md:order-2 order-1">
-        <h2 id="habit-title" class="text-3xl md:text-5xl font-extrabold tracking-tight text-washi-light">A habit you set</h2>
-        <p class="text-sumi/80 leading-relaxed">After your first lesson you choose a goal of 7, 14 or 30 days. Every practised day is a stamp in your book, a freeze covers a missed day, and you pick what to practise next: reviews, weak spots or kana.</p>
+        <h2 id="map-title" class="text-3xl md:text-5xl font-extrabold tracking-tight text-washi-light">A path you can see</h2>
+        <p class="text-sumi/80 leading-relaxed">Your map shows every lesson: the ones behind you and the one for today. Each lesson builds on the words you already know, and you can open a past one to review its words.</p>
       </div>
     </div>
   </section>
@@ -154,7 +150,7 @@
           <tbody class="text-sumi/80 [&_th]:p-5 [&_td]:p-5 [&_th]:font-bold [&_th]:text-washi-light [&_tr]:border-b [&_tr]:border-sumi/10 [&_tr:last-child]:border-0"><!-- taste-skill-ignore: row rules of a real data table -->
             <tr><th scope="row">Scheduling</th><td>FSRS or SM-2, yours to configure</td><td>Its own practice system</td><td class="bg-hanko/5">FSRS, built in, nothing to configure</td></tr>
             <tr><th scope="row">What you study</th><td>Decks you make or download</td><td>Duolingo's own course</td><td class="bg-hanko/5">A guided path from the first kana up</td></tr>
-            <tr><th scope="row">Daily habit</th><td>Up to you</td><td>Streaks, goals, leagues</td><td class="bg-hanko/5">A streak with freezes, a goal you choose, no leagues</td></tr>
+            <tr><th scope="row">Daily habit</th><td>Up to you</td><td>Streaks, goals, leagues</td><td class="bg-hanko/5">Short lessons, no leagues</td></tr>
             <tr><th scope="row">Start</th><td>Install, then pick a deck</td><td>App or browser, account to save</td><td class="bg-hanko/5">Browser, no account</td></tr>
             <tr><th scope="row">Where it's behind</th><td>Steep learning curve</td><td>Lighter on long-term memory</td><td class="bg-hanko/5">Young: web only for now</td></tr>
           </tbody>
@@ -202,8 +198,6 @@
     <h2 id="pro-adds-title" class="text-2xl md:text-3xl font-extrabold text-washi-light mb-2">What Pro adds</h2>
     <p class="text-sumi/80 mb-6">Or $6.99 a month, plus tax where it applies. Everything free stays free; Pro adds extras on top:</p>
     <ul class="flex flex-col gap-4 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
-      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>The Momiji collection: autumn colours, temple-bell sounds and a branch that turns red as you study.</span></li>
-      <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Seals for each streak milestone and each season you study, kept for good.</span></li>
       <li><span class="material-symbols-outlined" aria-hidden="true">check_circle</span><span>Writing correction and a conversation partner, arriving one after the other.</span></li>
     </ul>
     <ul class="flex flex-col gap-4 mt-6 text-sumi/80 leading-relaxed [&_li]:flex [&_li]:gap-3 [&_span.material-symbols-outlined]:text-matcha-green">
@@ -250,6 +244,6 @@
 
 </main>
 
-<!-- fd-footer:start --><footer class="w-full py-12 mt-auto border-t border-white/5 relative z-10" id="site-footer" style="background-color: rgb(var(--surface-rgb));"><div class="max-w-[1200px] mx-auto px-6 md:px-8"><div class="flex flex-col md:flex-row justify-between items-start gap-8"><div class="flex flex-col gap-3"><a class="inline-block no-underline" href="/"><span class="fd-wordmark text-xl">fudami</span></a><p class="text-sm text-washi-light/60 max-w-[280px]" data-i18n="footer.tagline">Japanese spaced repetition with a daily habit. Your memory sets the pace.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 gap-x-12 gap-y-10 md:flex md:gap-16"><div class="flex flex-col gap-2"><span class="text-xs font-bold uppercase tracking-widest text-washi-light/60 mb-1">Product</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/pricing" data-i18n="nav.pricing">Pricing</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://jisho.fudami.net">Dictionary</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/glossary">Glossary</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/fsrs">What is FSRS?</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/why-kana">Why kana?</a></div><div class="flex flex-col gap-2"><span class="text-xs font-bold uppercase tracking-widest text-washi-light/60 mb-1">Company</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/about" data-i18n="nav.about">About</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://github.com/snonow/fudami-landing" target="_blank" rel="noopener noreferrer">GitHub</a></div><div class="flex flex-col gap-2"><span class="text-xs font-bold uppercase tracking-widest text-washi-light/60 mb-1">Legal</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/privacy">Privacy</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/terms">Terms</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/legal">Legal notice</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/credits">Credits</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="mailto:privacy@fudami.net">Contact</a></div></div></div><div class="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-3"><span class="text-xs text-washi-light/60" data-i18n="footer.copy">© 2026 fudami. All rights reserved.</span></div></div></footer><!-- fd-footer:end -->
+<!-- fd-footer:start --><footer class="w-full py-12 mt-auto border-t border-white/5 relative z-10" id="site-footer" style="background-color: rgb(var(--surface-rgb));"><div class="max-w-[1200px] mx-auto px-6 md:px-8"><div class="flex flex-col md:flex-row justify-between items-start gap-8"><div class="flex flex-col gap-3"><a class="inline-block no-underline" href="/"><span class="fd-wordmark text-xl">fudami</span></a><p class="text-sm text-washi-light/60 max-w-[280px]" data-i18n="footer.tagline">Japanese spaced repetition with a daily habit. Your memory sets the pace.</p></div><div class="grid grid-cols-2 sm:grid-cols-3 gap-x-12 gap-y-10 md:flex md:gap-16"><div class="flex flex-col gap-2"><span class="text-xs font-bold text-washi-light/60 mb-1">Product</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/pricing" data-i18n="nav.pricing">Pricing</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://jisho.fudami.net">Dictionary</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/glossary">Glossary</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/fsrs">What is FSRS?</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/why-kana">Why kana?</a></div><div class="flex flex-col gap-2"><span class="text-xs font-bold text-washi-light/60 mb-1">Company</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="/about" data-i18n="nav.about">About</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://github.com/snonow/fudami-landing" target="_blank" rel="noopener noreferrer">GitHub</a></div><div class="flex flex-col gap-2"><span class="text-xs font-bold text-washi-light/60 mb-1">Legal</span><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/privacy">Privacy</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/terms">Terms</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/legal">Legal notice</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="https://fudami.net/credits">Credits</a><a class="text-sm text-washi-light/60 hover:text-washi-light transition-colors no-underline" href="mailto:privacy@fudami.net">Contact</a></div></div></div><div class="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-3"><span class="text-xs text-washi-light/60" data-i18n="footer.copy">© 2026 fudami. All rights reserved.</span></div></div></footer><!-- fd-footer:end -->
 </body>
 </html>

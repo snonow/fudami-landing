@@ -5,7 +5,7 @@
 <h1 align="center">fudami — Landing Page</h1>
 
 <p align="center">
-  <strong>Marketing site for fudami, the Japanese learning platform that combines spaced repetition science with calm, focused design.</strong>
+  <strong>Marketing site for fudami, the Japanese learning platform that combines spaced repetition science with a clear, focused design.</strong>
 </p>
 
 <p align="center">
