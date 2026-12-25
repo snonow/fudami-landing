@@ -23,6 +23,6 @@
   },
   "homepage": "https://github.com/snonow/fudami-landing#readme",
   "devDependencies": {
-    "jsdom": "^31.0.1"
+    "jsdom": "^31.3.0"
   }
 }
