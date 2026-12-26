@@ -432,7 +432,7 @@
         const c = el("div", { className: "flex flex-col gap-2" });
         c.appendChild(
           el("span", {
-            className: "text-xs font-bold uppercase tracking-widest text-washi-light/60 mb-1",
+            className: "text-xs font-bold text-washi-light/60 mb-1",
             text: t(column.title),
           }),
         );
@@ -586,7 +586,7 @@
       toast.appendChild(
         el("span", { className: "material-symbols-outlined text-hanko-red text-xl animate-pulse", text: "info" }),
       );
-      toast.appendChild(el("span", { className: "font-bold text-sm tracking-wide uppercase", text: message }));
+      toast.appendChild(el("span", { className: "font-bold text-sm", text: message }));
     
       document.body.appendChild(toast);
       void toast.offsetHeight; // force a frame so the transition actually runs
